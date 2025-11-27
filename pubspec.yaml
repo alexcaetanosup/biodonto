@@ -1,0 +1,30 @@
+name: biodonto_web
+description: Uma landing page responsiva para a clínica odontológica Biodonto, construída com Flutter.
+publish_to: 'none' # Evita o upload acidental para pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Pacotes necessários para o nosso projeto:
+  cupertino_icons: ^1.0.2
+  google_fonts: ^6.1.0 # Para a fonte Inter moderna
+  url_launcher: ^6.2.2  # Para abrir o link do WhatsApp (usado no cta_button.dart)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+# Esta seção deve estar configurada corretamente para que o Flutter encontre os assets.
+flutter:
+  uses-material-design: true
+  
+  # Caso você adicione assets como imagens no futuro:
+  # assets:
+  #   - assets/images/
