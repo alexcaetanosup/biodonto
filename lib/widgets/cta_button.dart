@@ -21,10 +21,12 @@ class CtaButton extends StatelessWidget {
     // Codifica a mensagem padrão para ser usada na URL
     // CORREÇÃO: Mudado de 'encodeComponent' para 'encodeComponent'
     final String message = Uri.encodeComponent(
-        "Olá, gostaria de agendar uma avaliação na clínica Biodonto.");
+      "Olá, gostaria de agendar uma avaliação na clínica Biodonto.",
+    );
     // Cria a URL usando o número de telefone de constants.dart
-    final Uri whatsappUrl =
-        Uri.parse("https://wa.me/$whatsappNumber?text=$message");
+    final Uri whatsappUrl = Uri.parse(
+      "https://wa.me/$whatsappNumber?text=$message",
+    );
 
     // Tenta abrir a URL
     if (await canLaunchUrl(whatsappUrl)) {
@@ -42,8 +44,10 @@ class CtaButton extends StatelessWidget {
       // Ícone corrigido: Usando Icons.message_rounded em vez do inexistente Icons.whatsapp
       icon: const Icon(Icons.message_rounded, size: 24),
       label: Padding(
-        padding:
-            EdgeInsets.symmetric(vertical: padding, horizontal: padding / 2),
+        padding: EdgeInsets.symmetric(
+          vertical: padding,
+          horizontal: padding / 2,
+        ),
         child: Text(
           buttonText,
           style: TextStyle(
@@ -63,4 +67,3 @@ class CtaButton extends StatelessWidget {
     );
   }
 }
-// Final do arquivo lib/widgets/cta_button.dart

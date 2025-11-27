@@ -25,11 +25,11 @@ const String heroSubtitle =
 
 // --- Estrutura de Serviços ---
 class Service {
-  final String title;
+  Service(this.title, this.description, this.icon);
+
   final String description;
   final IconData icon;
-
-  Service(this.title, this.description, this.icon);
+  final String title;
 }
 
 final List<Service> services = [
