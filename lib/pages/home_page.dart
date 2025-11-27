@@ -733,7 +733,6 @@ class Footer extends StatelessWidget {
           ),
           const SizedBox(height: 10),
           Text(
-            // "© ${DateTime.now().year} Todos os direitos reservados. Biodonto - Dr. Tarciso Renato Rodrigues.",
             "  © ${DateTime.now().year} Todos os direitos reservados.  ACS System - Contato: ${acsPhone}",
             style: const TextStyle(color: Colors.white70),
           ),

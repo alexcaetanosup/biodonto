@@ -63,3 +63,4 @@ class CtaButton extends StatelessWidget {
     );
   }
 }
+// Final do arquivo lib/widgets/cta_button.dart

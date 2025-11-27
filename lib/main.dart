@@ -31,3 +31,4 @@ class MyApp extends StatelessWidget {
     );
   }
 }
+// Final do arquivo lib/main.dart

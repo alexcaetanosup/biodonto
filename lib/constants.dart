@@ -54,3 +54,4 @@ final List<Service> services = [
     Icons.linear_scale,
   ),
 ];
+// --- Estrutura de Depoimentos ---
